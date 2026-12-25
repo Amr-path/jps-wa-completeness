@@ -1,0 +1,13 @@
+BasedOnStyle: Google
+ColumnLimit: 110
+IndentWidth: 4
+AllowShortIfStatementsOnASingleLine: AllIfsAndElse
+AllowShortLoopsOnASingleLine: false
+AllowShortFunctionsOnASingleLine: Inline
+AllowShortBlocksOnASingleLine: Never
+DerivePointerAlignment: false
+SortIncludes: Never
+AccessModifierOffset: -2
+AllowAllParametersOfDeclarationOnNextLine: true
+ConstructorInitializerAllOnOneLineOrOnePerLine: true
+NamespaceIndentation: None

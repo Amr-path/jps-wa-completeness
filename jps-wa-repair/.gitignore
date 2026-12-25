@@ -1,0 +1,9 @@
+!/results/
+out/
+__pycache__/
+/run
+/src/run
+/src/timing
+/src/scan_failures
+/src/values_of_K
+/src/library_ties

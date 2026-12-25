@@ -1,0 +1,4 @@
+cc 0 seed 1: 200000 grids without holes (sides up to 18, mean 60 free cells, 44 free 2x2 blocks), 2338456 runs, 22984402 arrivals, cells reached twice 0, not optimal 0
+cc 0 seed 2: 20000 grids without holes (sides up to 62, mean 570 free cells, 519 free 2x2 blocks), 238952 runs, 24399960 arrivals, cells reached twice 0, not optimal 0
+cc 1 seed 1: 200000 grids without holes (sides up to 18, mean 60 free cells, 44 free 2x2 blocks), 2338232 runs, 22919180 arrivals, cells reached twice 0, not optimal 0
+cc 1 seed 2: 20000 grids without holes (sides up to 62, mean 576 free cells, 521 free 2x2 blocks), 238940 runs, 24741750 arrivals, cells reached twice 0, not optimal 0

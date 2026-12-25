@@ -1,4 +1,13 @@
-# Canonical JPS under Weighted A* without re-expansions — code and data
+# Jump Point Search under Weighted A* without re-expansions
+
+The current version of this work, *Bounded-Suboptimal Jump Point Search without Re-expansions: Incompleteness and a Provable Repair*
+(A. Elshahed and M. K. B. Majahar Ali), uses only the folder [`jps-wa-repair/`](jps-wa-repair/README.md). It has its own README, programs and results.
+
+All other folders belong to an earlier version of the work. They are kept unchanged and are described below.
+
+---
+
+## Earlier version: Canonical JPS under Weighted A* without re-expansions — code and data
 
 Supplementary material for *Canonical Jump Point Search under Weighted A\* without re-expansions:
 completeness, bounds and the role of the closing discipline* (A. Elshahed and M. K. B. Majahar Ali,

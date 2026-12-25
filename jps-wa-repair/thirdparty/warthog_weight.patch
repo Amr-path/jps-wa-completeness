@@ -1,0 +1,14 @@
+diff --git a/apps/jps.cpp b/apps/jps.cpp
+index 3e034e4..d36b919 100644
+--- a/apps/jps.cpp
++++ b/apps/jps.cpp
+@@ -290,7 +290,8 @@ run_experiments(
+     bool checkopt, std::ostream& out)
+ {
+ 	WARTHOG_GINFO_FMT("start search with algorithm {}", alg_name);
+-	warthog::search::search_parameters par;
++	warthog::search::search_parameters par;
++	if(const char* wenv = std::getenv("JPS_WEIGHT")) { par.set_w_admissibility(std::atof(wenv)); } // added: weight of WA*
+ 	warthog::search::solution sol;
+ 	auto* expander = algo.get_expander();
+ 	if(expander == nullptr) return (int)std::errc::invalid_argument;

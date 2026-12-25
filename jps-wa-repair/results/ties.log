@@ -1,0 +1,20 @@
+warehouse-10-20-10-2-2
+37216 instances
+TP w=6/5 failures by rule (larger g, smaller g, fifo, lifo): 0 0 0 0, instances that depend on the rule: 0
+TP w=2/1 failures by rule (larger g, smaller g, fifo, lifo): 20 13 20 13, instances that depend on the rule: 7
+TP w=4/1 failures by rule (larger g, smaller g, fifo, lifo): 3314 3314 3314 3314, instances that depend on the rule: 0
+TP w=8/1 failures by rule (larger g, smaller g, fifo, lifo): 5547 5547 5547 5547, instances that depend on the rule: 0
+IP w=6/5 failures by rule (larger g, smaller g, fifo, lifo): 0 0 0 0, instances that depend on the rule: 0
+IP w=2/1 failures by rule (larger g, smaller g, fifo, lifo): 0 0 0 0, instances that depend on the rule: 0
+IP w=4/1 failures by rule (larger g, smaller g, fifo, lifo): 64 64 64 64, instances that depend on the rule: 0
+IP w=8/1 failures by rule (larger g, smaller g, fifo, lifo): 140 140 140 140, instances that depend on the rule: 0
+warehouse-20-40-10-2-2
+49987 instances
+TP w=6/5 failures by rule (larger g, smaller g, fifo, lifo): 0 0 0 0, instances that depend on the rule: 0
+TP w=2/1 failures by rule (larger g, smaller g, fifo, lifo): 187 113 182 116, instances that depend on the rule: 74
+TP w=4/1 failures by rule (larger g, smaller g, fifo, lifo): 11682 11682 11682 11682, instances that depend on the rule: 0
+TP w=8/1 failures by rule (larger g, smaller g, fifo, lifo): 12446 12446 12446 12446, instances that depend on the rule: 0
+IP w=6/5 failures by rule (larger g, smaller g, fifo, lifo): 0 0 0 0, instances that depend on the rule: 0
+IP w=2/1 failures by rule (larger g, smaller g, fifo, lifo): 1 0 1 0, instances that depend on the rule: 1
+IP w=4/1 failures by rule (larger g, smaller g, fifo, lifo): 287 287 287 287, instances that depend on the rule: 0
+IP w=8/1 failures by rule (larger g, smaller g, fifo, lifo): 454 454 454 454, instances that depend on the rule: 0

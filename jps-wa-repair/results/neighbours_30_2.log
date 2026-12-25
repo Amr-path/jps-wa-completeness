@@ -1,0 +1,6 @@
+IP L=30 w=2 cells changed 0: grids 1, t reachable 1, no path 1, above bound 0, repair wrong 0
+IP L=30 w=2 cells changed 1: grids 340, t reachable 340, no path 232, above bound 0, repair wrong 0
+IP L=30 w=2 cells changed 2: grids 57630, t reachable 57540, no path 26831, above bound 0, repair wrong 0
+TP L=30 w=2 cells changed 0: grids 1, t reachable 1, no path 1, above bound 0, repair wrong 0
+TP L=30 w=2 cells changed 1: grids 340, t reachable 340, no path 240, above bound 0, repair wrong 0
+TP L=30 w=2 cells changed 2: grids 57630, t reachable 57540, no path 28672, above bound 0, repair wrong 0

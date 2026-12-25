@@ -1,0 +1,11 @@
+optimum 11.0
+canonical JPS                      cost 19.83 path ['A', 'C', 'D', 'E', 'B', 'T']
+     expansions: A(g=0.0,fw=110.0) C(g=11.4,fw=21.4) D(g=13.4,fw=43.4) E(g=15.4,fw=53.7) B(g=17.4,fw=41.6) T(g=19.8,fw=19.8)
+BJPS bound 8                       cost None path None
+     expansions: A(g=0.0,fw=110.0) B(g=9.4,fw=33.6) C(g=11.4,fw=21.4) D(g=13.4,fw=43.4) E(g=15.4,fw=53.7) (7, 1)(g=7.8,fw=56.1) F(g=20.7,fw=80.7) G(g=3.0,fw=83.0) (5, 1)(g=19.8,fw=88.1)
+BJPS bound 2                       cost 11.0 path ['A', (2, 3), 'G', 'F', (7, 3), (9, 3), 'T']
+     expansions: A(g=0.0,fw=110.0) (3, 2)(g=3.4,fw=87.6) (5, 2)(g=5.4,fw=69.6) (7, 2)(g=7.4,fw=51.6) B(g=9.4,fw=33.6) C(g=11.4,fw=21.4) D(g=13.4,fw=43.4) E(g=15.4,fw=53.7) (8, 3)(g=18.8,fw=48.8) (7, 0)(g=17.4,fw=69.8) (6, 1)(g=18.8,fw=77.1) (5, 1)(g=19.8,fw=88.1) (2, 3)(g=2.0,fw=92.0) G(g=3.0,fw=83.0) F(g=5.0,fw=65.0) (7, 3)(g=7.0,fw=47.0) (10, 4)(g=10.4,fw=24.6) (9, 3)(g=9.0,fw=29.0) T(g=11.0,fw=11.0)
+JPS, turning cells as nodes        cost 11.0 path ['A', 'G', 'F', (7, 3), 'T']
+     expansions: A(g=0.0,fw=110.0) G(g=3.0,fw=83.0) F(g=5.0,fw=65.0) (7, 3)(g=7.0,fw=47.0) T(g=11.0,fw=11.0)
+JPScc on the same map              cost None path None
+     expansions: A(g=0.0,fw=110.0) (10, 2)(g=10.4,fw=24.6) (11, 1)(g=11.8,fw=31.8) (10, 0)(g=13.2,fw=47.4) (9, 1)(g=14.7,fw=42.9) (6, 1)(g=6.8,fw=65.1) (6, 3)(g=18.5,fw=68.5) (4, 3)(g=20.5,fw=90.5) (2, 3)(g=2.0,fw=92.0)

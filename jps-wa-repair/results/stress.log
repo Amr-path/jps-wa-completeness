@@ -1,0 +1,247 @@
+generator 0 maps 10000 BAD 0
+  IP bounded fls twice             354
+  IP bounded lazy twice            74
+  IP bounded none                  7
+  IP bounded runs                  270968
+  IP cc K=1 thrice                 1
+  IP cc fls twice                  104
+  IP cc lazy twice                 17
+  IP cc none                       8
+  IP cc runs                       135484
+  IP fls twice                     140
+  IP indexed fls differs           13
+  IP lazy twice                    32
+  IP runs                          135484
+  TP K=1 thrice                    1
+  TP bounded K=1 thrice            1
+  TP bounded fls twice             434
+  TP bounded lazy twice            101
+  TP bounded none                  21
+  TP bounded runs                  270968
+  TP cc K=1 thrice                 3
+  TP cc fls twice                  180
+  TP cc lazy twice                 53
+  TP cc none                       41
+  TP cc runs                       135484
+  TP fls twice                     176
+  TP indexed fls differs           13
+  TP lazy twice                    36
+  TP runs                          135484
+  unreachable                      115624
+  unreachable certified            104814
+with visibility test: generator 0 maps 10000 BAD 0
+  IP K=1 thrice                    1
+  IP bounded K=1 thrice            1
+  IP bounded fls twice             430
+  IP bounded lazy twice            91
+  IP bounded none                  2
+  IP bounded runs                  274432
+  IP cc K=1 thrice                 1
+  IP cc fls twice                  86
+  IP cc lazy twice                 13
+  IP cc runs                       137216
+  IP fls twice                     160
+  IP indexed fls differs           166591
+  IP lazy twice                    40
+  IP runs                          137216
+  TP K=1 thrice                    1
+  TP bounded K=1 thrice            1
+  TP bounded fls twice             530
+  TP bounded lazy twice            115
+  TP bounded none                  3
+  TP bounded runs                  274432
+  TP cc fls twice                  112
+  TP cc lazy twice                 11
+  TP cc runs                       137216
+  TP fls twice                     260
+  TP indexed fls differs           304754
+  TP lazy twice                    51
+  TP runs                          137216
+  unreachable                      116160
+  unreachable certified            106111
+generator 1 maps 10000 BAD 0
+  IP bounded fls twice             27736
+  IP bounded lazy twice            13868
+  IP bounded none                  13868
+  IP bounded runs                  78808
+  IP cc runs                       39404
+  IP fls twice                     19882
+  IP lazy twice                    9941
+  IP none                          9941
+  IP runs                          39404
+  TP bounded fls twice             36778
+  TP bounded lazy twice            18389
+  TP bounded none                  18389
+  TP bounded runs                  78808
+  TP cc fls twice                  4
+  TP cc lazy twice                 2
+  TP cc none                       2
+  TP cc runs                       39404
+  TP fls twice                     22198
+  TP lazy twice                    11099
+  TP none                          11099
+  TP runs                          39404
+  unreachable                      448
+  unreachable certified            448
+with visibility test: generator 1 maps 10000 BAD 0
+  IP bounded runs                  78768
+  IP cc runs                       39384
+  IP indexed fls differs           153324
+  IP runs                          39384
+  TP bounded runs                  78768
+  TP cc runs                       39384
+  TP indexed fls differs           155132
+  TP runs                          39384
+  unreachable                      520
+  unreachable certified            520
+generator 2 maps 10000 BAD 0
+  IP bounded fls twice             6916
+  IP bounded lazy twice            3458
+  IP bounded none                  3458
+  IP bounded runs                  75704
+  IP cc runs                       37852
+  IP fls twice                     4612
+  IP indexed fls differs           1
+  IP lazy twice                    2306
+  IP none                          2306
+  IP runs                          37852
+  TP bounded fls twice             9720
+  TP bounded lazy twice            4860
+  TP bounded none                  4860
+  TP bounded runs                  75704
+  TP cc fls twice                  6
+  TP cc lazy twice                 3
+  TP cc none                       3
+  TP cc runs                       37852
+  TP fls twice                     6068
+  TP lazy twice                    3034
+  TP none                          3034
+  TP runs                          37852
+  unreachable                      7904
+  unreachable certified            7900
+with visibility test: generator 2 maps 10000 BAD 0
+  IP bounded runs                  75808
+  IP cc runs                       37904
+  IP indexed fls differs           134847
+  IP runs                          37904
+  TP bounded runs                  75808
+  TP cc runs                       37904
+  TP indexed fls differs           140654
+  TP runs                          37904
+  unreachable                      8160
+  unreachable certified            8160
+generator 3 maps 10000 BAD 0
+  IP bounded fls twice             142
+  IP bounded lazy twice            46
+  IP bounded none                  9
+  IP bounded runs                  189568
+  IP cc fls twice                  52
+  IP cc lazy twice                 9
+  IP cc none                       6
+  IP cc runs                       94784
+  IP fls twice                     40
+  IP indexed fls differs           7
+  IP lazy twice                    15
+  IP runs                          94784
+  TP bounded fls twice             158
+  TP bounded lazy twice            57
+  TP bounded none                  13
+  TP bounded runs                  189568
+  TP cc fls twice                  92
+  TP cc lazy twice                 27
+  TP cc none                       12
+  TP cc runs                       94784
+  TP fls twice                     58
+  TP indexed fls differs           5
+  TP lazy twice                    22
+  TP runs                          94784
+  unreachable                      127736
+  unreachable certified            121476
+with visibility test: generator 3 maps 10000 BAD 0
+  IP bounded fls twice             70
+  IP bounded lazy twice            23
+  IP bounded none                  3
+  IP bounded runs                  190280
+  IP cc fls twice                  20
+  IP cc lazy twice                 5
+  IP cc runs                       95140
+  IP fls twice                     32
+  IP indexed fls differs           132300
+  IP lazy twice                    7
+  IP runs                          95140
+  TP bounded fls twice             138
+  TP bounded lazy twice            47
+  TP bounded none                  1
+  TP bounded runs                  190280
+  TP cc fls twice                  48
+  TP cc lazy twice                 12
+  TP cc runs                       95140
+  TP fls twice                     62
+  TP indexed fls differs           203060
+  TP lazy twice                    18
+  TP runs                          95140
+  unreachable                      126376
+  unreachable certified            120789
+generator 4 maps 10000 BAD 0
+  IP bounded K=1 thrice            9
+  IP bounded fls twice             1842
+  IP bounded lazy twice            404
+  IP bounded none                  5
+  IP bounded runs                  209312
+  IP cc K=1 thrice                 1
+  IP cc fls twice                  522
+  IP cc lazy twice                 86
+  IP cc runs                       104656
+  IP fls twice                     438
+  IP indexed fls differs           24
+  IP lazy twice                    87
+  IP runs                          104656
+  TP K=1 thrice                    2
+  TP bounded K=1 thrice            12
+  TP bounded fls twice             2256
+  TP bounded lazy twice            435
+  TP bounded none                  4
+  TP bounded runs                  209312
+  TP cc K=1 thrice                 7
+  TP cc fls twice                  880
+  TP cc lazy twice                 147
+  TP cc none                       2
+  TP cc runs                       104656
+  TP fls twice                     784
+  TP indexed fls differs           38
+  TP lazy twice                    141
+  TP runs                          104656
+  unreachable                      159448
+  unreachable certified            140986
+with visibility test: generator 4 maps 10000 BAD 0
+  IP K=1 thrice                    1
+  IP bounded K=1 thrice            5
+  IP bounded fls twice             2152
+  IP bounded lazy twice            432
+  IP bounded none                  4
+  IP bounded runs                  210976
+  IP cc K=1 thrice                 4
+  IP cc fls twice                  540
+  IP cc lazy twice                 81
+  IP cc runs                       105488
+  IP fls twice                     640
+  IP indexed fls differs           117912
+  IP lazy twice                    134
+  IP runs                          105488
+  TP K=1 thrice                    5
+  TP bounded K=1 thrice            15
+  TP bounded fls twice             2484
+  TP bounded lazy twice            491
+  TP bounded none                  3
+  TP bounded runs                  210976
+  TP cc K=1 thrice                 3
+  TP cc fls twice                  1002
+  TP cc lazy twice                 145
+  TP cc runs                       105488
+  TP fls twice                     892
+  TP indexed fls differs           241370
+  TP lazy twice                    139
+  TP runs                          105488
+  unreachable                      156880
+  unreachable certified            137312
+STRESSDONE
